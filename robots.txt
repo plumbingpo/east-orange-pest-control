@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eastorangepestcontrolco.com/sitemap.xml
